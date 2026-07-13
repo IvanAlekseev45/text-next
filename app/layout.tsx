@@ -1,12 +1,16 @@
+import TanStackProvider from "@/components/TanStackProvider/TanStackProvider";
+
 interface LayoutProps {
   children: React.ReactNode;
 }
 
 const Layout = ({ children }: LayoutProps) => {
   return (
-    <html>
+    <html lang="en">
       <body>
-        <main>{children}</main>
+        <TanStackProvider>
+          <main>{children}</main>
+        </TanStackProvider>
       </body>
     </html>
   );
