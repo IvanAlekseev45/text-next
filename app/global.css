@@ -1,5 +1,4 @@
 html {
-  font-size: 14px;
   box-sizing: border-box;
   -webkit-text-size-adjust: 100%;
 }
@@ -12,7 +11,25 @@ html {
 
 body {
   margin: 0;
+  font-size: 14px;
   line-height: 1.4;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 img,
@@ -23,14 +40,6 @@ svg {
   display: block;
   max-width: 100%;
   height: auto;
-}
-
-ul,
-ol {
-  margin-top: 0;
-  margin-bottom: 0;
-  padding-left: 0;
-  list-style: none;
 }
 
 a {
@@ -48,19 +57,6 @@ select {
 
 button {
   cursor: pointer;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p {
-  margin-top: 0;
-  margin-bottom: 0;
-  font-size: inherit;
-  font-weight: inherit;
 }
 
 .visually-hidden {
